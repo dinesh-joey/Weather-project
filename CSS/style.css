@@ -1,0 +1,641 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-size: 16px;
+    background-color: white;
+    color: black;
+}
+
+main {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 250%;
+} */
+
+
+
+
+
+ /* body {
+    font-family: verdana;
+    font-size: 2em;
+}
+#mySubmit {
+    font-size: 1em;
+}  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 0%, 71%);
+
+}
+
+h1{
+    color: hsla(240, 100%, 50%, 0.608);
+}
+
+form {
+    background-color: hsl(0, 0%, 100%);
+    text-align: center;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.605);
+    box-shadow: 5px 5px 15px hsl(136, 97%, 12%); 
+}
+
+#textbox {
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid hsla(0, 0%, 0%, 0.649);
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 15px;
+    font-size: 1.5em;
+    background-color: black;
+    color: hsl(120, 98%, 48%);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover {
+   background-color: hsl(120, 98%, 49%); 
+   color: black;
+}
+
+#result {
+    font-size: 1.75em;
+    font-weight: bold;
+} */
+
+
+
+
+
+
+
+
+
+
+/* 
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 20%);
+}
+
+
+#calculator {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    border-radius: 30px;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+#display {
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: hsla(0, 1%, 21%, 0.389);
+    color: white;
+}
+
+
+#keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 15px;
+    max-width: 500px;
+}
+
+
+button {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: hsl(0, 0%, 30%);
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: hsla(60, 100%, 50%, 0.755);
+}
+button:active{
+    background-color: hsla(60, 100%, 600%, 0.755);
+}
+.operator-btn {
+    background-color: hsl(39, 100%, 55%);
+}
+.operator-btn:hover {
+    background-color: hsl(39, 100%, 65%);
+}
+.operator-btn:active {
+    background-color: hsl(39, 100%, 75%);
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body {
+    margin: 0;
+}
+
+
+#myBox{
+   background-color: lightgreen; 
+   width: 200px;
+   height: 200px;
+   font-weight: bold;
+   font-size: 7.5rem;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+   box-shadow: 5px 5px 15px;
+   cursor: pointer;
+} */
+
+/* #btn {
+    font-size: 3rem;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* #myButton {
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 15px ;
+}
+
+.enabled {
+    background-color: green;
+    color: white;
+}
+
+.disabled {
+    background-color: aqua;
+    color: rgba(0, 0, 0, 0.715);
+}
+
+.hover {
+    box-shadow: 5px 5px 15px black;
+    font-weight: bold;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+/* -----------------------------Rock, paper, scissors game ----------------------------------------*/
+
+/* body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: radial-gradient(steelblue, grey);
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: hsla(0, 0%, 20%); 
+   
+}
+
+.choices{
+    margin-bottom: 30px;
+}
+
+.choices button {
+    font-size: 7rem;
+    min-width: 160px;
+    margin: 0px 10px;
+    border-radius: 250px;
+    box-shadow: 5px 5px 15px;
+    cursor: pointer;
+    background-color: hsla(182, 25%, 50%, 0.814);
+    transition: background-color 0.5s ease;
+    border: none;
+}
+
+.choices button:active{
+    transform: scale(0.9);
+}
+
+.choices button:hover {
+    background-color: hsla(182, 25%, 70%, 0.814);
+}
+
+#playerDisplay, #computerDisplay {
+    font-size: 2.5rem;
+}
+
+#resultDisplay {
+    font-size: 5rem;
+    color: rgba(52, 246, 4, 0.666); 
+    margin: 30px 0;
+}
+
+.scoreDisplay {
+    font-size: 2rem;
+}
+
+.greenText, #playerScoreDisplay {
+    color: green
+}
+
+.redText, #computerScoreDisplay {
+    color: red;
+}
+
+.greyText {
+    color: rgb(128, 128, 128)
+} */
+
+
+
+
+
+
+/* .slider{
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider img{
+    width:100%;
+    display: none;
+}
+
+img.displaySlide{
+    display: block;
+} */
+
+
+
+
+
+
+
+
+
+
+
+/* #pokemonName{
+    background-color: aliceblue;
+    color: black;
+    border-radius: 5px;
+    font-size: 2rem;
+    padding: 10px 10px;
+    margin: 0;
+}
+#btn{
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    display: flex;
+    margin-top: 10px;
+} */
+
+
+
+/* 
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    background-color: aliceblue;
+}
+#pokemonName{
+    font-size: 2.5rem;
+    border-radius: 15px;
+    padding: 10px 10px;
+    color: black;
+    background-color: thistle;
+    margin: 0;
+    box-shadow: 5px 5px 15px black;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#btn{
+    font-size: 2rem;
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px ;
+    cursor: pointer;
+    padding: 10px 15px;
+    box-shadow: 2px 2px 15px black;
+}
+#btn:hover{
+    background-color: rgb(86, 200, 154);
+    border: none;
+    
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    background-color: azure;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#pokemonName{
+    background-color: aliceblue;
+    color: black;
+    border-radius: 15px;
+    font-size: 2rem;
+    padding: 10px 10px;
+    margin: 0;
+}
+
+#btn{
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+#btn:hover{
+    background-color: rgba(0, 0, 0, 0.474);
+    transition: background-color 0.2s ease;
+    border: none;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 0%, 95%);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.weatherForm{
+    margin: 20px;
+}
+.cityInput{
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+}
+button[type="submit"]{
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color: hsl(122, 39%, 50%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button[type="submit"]:hover{
+    background-color: hsl(122, 39%, 40%);
+}
+.card{
+    background: linear-gradient(180deg, hsl(210, 100%, 75%), hsl(40, 100%, 75%));
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+p{
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+.cityDisplay, .tempDisplay{
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.75);
+    margin-bottom: 25px;
+}
+.humidityDisplay{
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.descDisplay{
+    font-size: 2rem;
+    font-style: italic;
+    font-weight: bold;
+}
+.weatherEmoji{
+    margin: 0;
+    font-size: 7.5rem;
+}
+.errorDisplay{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.75);
+}
+
+
+
+
+/* #locationBtn{
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color: hsl(122, 39%, 50%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#locationBtn:hover{
+    background-color: hsl(122, 39%, 40%);
+} */
